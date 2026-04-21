@@ -1,0 +1,7 @@
+node_modules/
+recordings/
+__pycache__/
+data/events.json
+data/patients.json
+.env
+dist/
